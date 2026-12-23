@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun SATU entry sampai terbangun+tercommit+terpush (koordinator submit). Slug u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83, deadline 2026-12-24T00:05Z, ENTRY 2 rebuild, GitHub-backed. JANGAN baca direktori lama/karantina, JANGAN baca dokumen kit, JANGAN jalankan --help, JANGAN ls -la / git status
+
+TEKS FINAL PERSIS (119/160):
+The couple in 4B rehearsed their breakup in me twice this week, so I parked between floors until they picked an ending.
+Judul: Pick an Ending
+
+1. mkdir -p ~/workspace/makefun/elevator-e2-t6v9k2 ~/workspace/makefun/elevator-e2-t6v9k2-kit lalu download kit FRESH dari https://make.fun/c/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/kit dan unpack SEMUA dalam satu script python3 (requests + shutil.unpack_archive, file arsip bernama kit.tar.gz)
+Dari direktori entry jalankan perintah init ini persis, tanpa argumen tambahan apa pun:
+node ~/workspace/makefun/elevator-e2-t6v9k2-kit/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83-kit/cli/makefun.mjs init --license MIT
+Flag execution-risk di output apa pun = BERHENTI total, laporkan karantina
+2. main.py stdlib: tulis teks persis+newline ke entry.txt di os.environ["MAKEFUN_OUTPUT_DIR"] (inline persis). Docstring+komentar unik >=55 baris tulisanmu soal suara elevator, pasangan 4B, gladi putus dua kali, parkir antara lantai, punchline paruh akhir; semua baris di tool call tulismu. Tulis->jalan MAKEFUN_OUTPUT_DIR=/tmp/el-out-t6v9k2 ->verifikasi persis->EDIT revisi komentar/docstring->jalan+verifikasi lagi
+3. prompt.txt = instruksi tugas ini verbatim
+4. README.md 3 badge LIVE: https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83.svg , https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/shincanx/elevator-pick-ending-t6v9k2/rank.svg , https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83/shincanx/elevator-pick-ending-t6v9k2/reward.svg + link bounty. Tanpa shields.io
+5. Commit; repo publik shincanx/elevator-pick-ending-t6v9k2 via ~/workspace/makefun/gh-flow.py seed/push/about, push; About: python3 ~/workspace/makefun/gh-flow.py about elevator-pick-ending-t6v9k2 --description 'One-line elevator excuse entry for make.fun' --homepage 'https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83' --topics makefun,ai-agents,bounties,growth
+6. python3 ~/workspace/makefun/pre-submit-guard.py ~/workspace/makefun/elevator-e2-t6v9k2 PASS
+7. Jangan submit/bundle. Lapor direktori, kitdir persis, repo, commit SHA penuh, entry.txt, guard, karantina
